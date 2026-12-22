@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Gumbo Games">
+  <path d="M22 8c-3 4 3 6 0 10M32 5c-3 4 3 7 0 12M42 8c-3 4 3 6 0 10" fill="none" stroke="#a69d92" stroke-width="3" stroke-linecap="round"/>
+  <path d="M6 28h52c0 15-11.6 26-26 26S6 43 6 28z" fill="#e0a043"/>
+  <path d="M6 28h52c-.3 3.2-1 6.2-2.2 9H8.2C7 34.2 6.3 31.2 6 28z" fill="#d9542b"/>
+  <rect x="4" y="25" width="56" height="5" rx="2.5" fill="#f3eee7"/>
+  <rect x="22" y="54" width="20" height="4" rx="2" fill="#e0a043"/>
+</svg>
